@@ -1,0 +1,16 @@
+[theme]
+base = "dark"
+primaryColor = "#e76624"
+backgroundColor = "#101418"
+secondaryBackgroundColor = "#1a2027"
+textColor = "#ede6da"
+linkColor = "#ffa36b"
+borderColor = "#2b333d"
+baseRadius = "small"
+font = "Barlow:https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Barlow Condensed:https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap, sans-serif"
+codeFont = "JetBrains Mono:https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap, monospace"
+chartCategoricalColors = ["#338ced", "#00a888", "#e76624", "#9c958a"]
+
+[server]
+headless = true
